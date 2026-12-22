@@ -21,3 +21,37 @@
 -- using above data we can observe that the people who are belonged to the 3rd class has the highest survived rate when compared with other classes.
 
 -- Also can interpret that in all the 3 classess the survival of male passengers is high compared with the female passengers.
+
+### Week 2 Analysis
+# Exploratory Analysis
+-- removing the cabin column - due to more cells are empty and for a single person there will be assigned only one cabin(for present analysis it may have less preference).
+
+-- filling missing values of age with median.
+
+-- filling the embarked values with most common values i.e., using mode.
+
+-- counting and removing duplicate data.
+
+-- checking the null values.
+
+-- creating new feature's called family_size and is_alone.
+
+-- using pandas.get_dummies() to convert categorical columns into numerical columns and adding age_group
+
+## plotting boxplot of fare
+
+** By plotting the box plot I had observed that there are outliers.
+
+** For handling this outlier I would remove the max outlier and replace it with mean or median because it can lead the model or the prediction in wrong direction.
+
+** There are some other outliers but it was not large as previous outlier so I think it is better to keep them.
+
+## plotting bar graph for the age_group
+
+** In the above graph we can observe that the adult's are more members present in the titanic ship.
+
+** After adults the teens are more compared to child and senior's
+
+## The survival rate of different age groups
+
+** using the above graph we can interpret that the survival rate of the children is more compared to other age groups.
