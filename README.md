@@ -56,6 +56,11 @@
 
 ** using the above graph we can interpret that the survival rate of the children is more compared to other age groups.
 
+## week-3
+### Observations of above graph regarding the selection of the model 
+
+* By seeing the above graph all the 3 models have somewhat similar accuracy, precision, recall values but when closely observe I think the random forest algorithm after tuning using GridsearchCV has performed better.
+
 ## Internship
 
 This project was built during the remote [data science internship](https://www.skill-me-intern.in/internships/data-science?utm_source=github&utm_medium=readme&utm_campaign=project_readme) at [SkillMe](https://www.skill-me-intern.in/?utm_source=github&utm_medium=readme). Each weekly milestone was reviewed and approved by the SkillMe team.
